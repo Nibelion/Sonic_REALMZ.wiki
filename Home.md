@@ -4,6 +4,5 @@ Welcome to the Sonic_REALMZ wiki!
 
 * Performance optimization
 * Create skills and stats system
-* New content
-+ Simple AI for badniks
-+ Add new badniks
+* Simple AI for badniks
+* Add new badniks
